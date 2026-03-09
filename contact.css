@@ -1,0 +1,148 @@
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #e40c9f;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    
+}
+ .card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+
+}
+body{
+    background-image: url(https://i.pinimg.com/736x/29/eb/a7/29eba71700a1e5cb132feb2aa87a47c3.jpg);
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 20px; 
+    overflow: hidden; 
+    background: #fff;
+    max-width: 250px;
+}
+
+.search-input {
+    border: none;
+    padding: 8px 15px;
+    outline: none; 
+    width: 100%;
+    font-size: 14px;
+}
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h4 {
+    color: #f8a5c2;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #2d3436;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    color: #636e72;
+    margin-bottom: 30px;
+}
+
+
+.hero-btns button {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+} 
+ 
+ 
+ .section-contact {
+    padding: 80px 5%;
+   /* Rose très pâle pour la douceur */
+    text-align: center;
+}
+
+.contact-container h2 {
+    color: #e6ddd8; /* Brun profond */
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.contact-container p {
+    color: #dacaca;
+    margin-bottom: 40px;
+}
+
+.reseaux-sociaux {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; /* Pour que ça passe sur 2 lignes sur téléphone */
+}
+
+/* Style de base des boutons */
+.btn-contact {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(222, 123, 123);
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Couleurs spécifiques */
+.insta {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.snap {
+    background-color: #FFFC00;
+    color: #000; /* Texte noir pour le jaune Snap */
+}
+
+.mail {
+    background-color: #f8a5c2; /* Ton rose signature */
+}
+
+/* Effets au survol (Hover) */
+.btn-contact:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    filter: brightness(1.1);
+}
+
+.icon {
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.nom-reseau {
+    font-size: 1.1rem;
+}
+
+/* Adaptation Mobile */
+@media (max-width: 600px) {
+    .reseaux-sociaux {
+        flex-direction: column;
+        align-items: center;
+    }
+    .btn-contact {
+        width: 80%;
+        justify-content: center;
+    }
+}

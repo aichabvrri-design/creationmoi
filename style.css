@@ -1,0 +1,299 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    background-image: url(https://i.pinimg.com/1200x/4d/4d/2f/4d4d2fc56ac07950d5ec52d8988d965b.jpg);
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span { color: #f8a5c2; }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #e40c9f;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    
+}
+ .card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 20px; 
+    overflow: hidden; 
+    background: #fff;
+    max-width: 250px;
+}
+
+.search-input {
+    border: none;
+    padding: 8px 15px;
+    outline: none; 
+    width: 100%;
+    font-size: 14px;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    padding: 0 10px;
+    cursor: pointer;
+    color: #666;
+    font-size: 16px;
+}
+
+.search-btn:hover {
+    color: #f8a5c2; 
+}
+.hero {
+    display: flex;
+    align-items: center;
+    background-color: #fef4f6; 
+    padding: 50px 10%;
+    height: 80vh;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h4 {
+    color: #f8a5c2;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #2d3436;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    color: #636e72;
+    margin-bottom: 30px;
+}
+
+
+.hero-btns button {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-pink {
+    background-color: #f8a5c2;
+    color: white;
+    margin-right: 10px;
+}
+
+.btn-white {
+    background-color: white;
+    color: #333;
+    border: 1px solid #eee ;
+
+}
+
+.galerie-horizontale {
+    padding: 30px 2%;
+    background-color: #fff;
+}
+
+.grille-5-photos {
+    display: grid;
+    
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 15px; 
+    text-align: center;
+}
+
+.item-photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mots-cles {
+    font-size: 0.75rem;
+    color: #3d2b1f;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.cadre-rond {
+    width: 100%; 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden;
+    border-radius: 50%;
+    border: 2px solid #f8a5c2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cadre-rond img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.TEXT h1
+{
+    align: center;
+    color: rgb(227, 75, 100);
+    font-size: 40px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(to right, #b58976, #f2d4b7);
+
+}
+.problemes-peau {
+    padding: 60px 5%;
+    background-color: #fffafb;
+    text-align: center;
+}
+
+.titre-section {
+    color: #3d2b1f;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.sous-titre {
+    color: #888;
+    margin-bottom: 50px;
+    font-style: italic;
+}
+
+.grille-problemes {
+    display: grid;
+    
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.carte-type {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.carte-type:hover {
+    transform: translateY(-10px);
+    border-bottom: 4px solid #f8a5c2; 
+}
+
+.cercle-image {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f0f0f0;
+    border: 2px solid #f8a5c2;
+}
+
+.cercle-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carte-type h3 {
+    color: #3d2b1f;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.description, .solution {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+
+.ingredients-rois {
+    padding: 60px;
+    background: #fff;
+    text-align: center;
+}
+.grille-ingredients {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+.photo-ronde {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #f8a5c2;
+    margin: 0 auto 15px;
+}
+.photo-ronde img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.ingredient-item h3 { color: #3d2b1f; }
+.chiffres-cles {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+    background-color: #3d2b1f; 
+    color: #f8a5c2; 
+    text-align: center;
+}
+
+.nombre {
+    font-size: 3rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.stat-item p {
+    color: #fff;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}

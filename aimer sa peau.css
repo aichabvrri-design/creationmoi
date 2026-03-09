@@ -1,0 +1,170 @@
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #e40c9f;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    
+}
+ .card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 20px; 
+    overflow: hidden; 
+    background: #fff;
+    max-width: 250px;
+}
+
+.search-input {
+    border: none;
+    padding: 8px 15px;
+    outline: none; 
+    width: 100%;
+    font-size: 14px;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    padding: 0 10px;
+    cursor: pointer;
+    color: #666;
+    font-size: 16px;
+}
+
+.search-btn:hover {
+    color: #f8a5c2; 
+}
+.hero {
+    display: flex;
+    align-items: center;
+    background-color: #fef4f6; 
+    padding: 50px 10%;
+    height: 80vh;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h4 {
+    color: #f8a5c2;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #2d3436;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    color: #636e72;
+    margin-bottom: 30px;
+}
+
+
+.hero-btns button {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-pink {
+    background-color: #f8a5c2;
+    color: white;
+    margin-right: 10px;
+}
+
+.btn-white {
+    background-color: white;
+    color: #333;
+    border: 1px solid #eee !important;
+
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+}
+.container h1{
+    text-align: center;
+      box-shadow: 0 15px 35px pink(226, 89, 174, 0.1);
+      box-shadow: #e40c9f;
+                 }
+
+body{
+    background-image: url(https://i.pinimg.com/1200x/72/e8/49/72e8499cd5c1c12939df84d5e33049d8.jpg);
+}
+
+
+.hommage-section {
+    padding: 60px 10%;
+    background-color: #fffafb; 
+}
+
+.hommage-container {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    gap: 50px; 
+}
+
+.hommage-texte {
+    flex: 1; 
+}
+
+.hommage-texte h2 {
+    color: #3d2b1f; 
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif; 
+}
+
+.hommage-texte p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.citation {
+    font-style: italic;
+    font-weight: bold;
+    color: #f8a5c2; 
+    border-left: 4px solid #f8a5c2;
+    padding-left: 20px;
+    margin-top: 30px;
+}
+
+.hommage-photo {
+    flex: 1; 
+    text-align: right;
+}
+
+.hommage-photo img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px; 
+    box-shadow: 20px 20px 0px #f8a5c2; 
+}
